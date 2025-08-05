@@ -20,7 +20,7 @@ struct NotificationManager {
     private static var coreDataViewModel: CoreDataViewModel = CoreDataViewModel()
 
     public static func requirePermissions() {
-        
+        //
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .badge, .sound]) { status, error in
             if !status, let error = error {
                 fatalError("Error request not done(\(error.localizedDescription))")
@@ -60,4 +60,6 @@ struct NotificationManager {
     }
     
 }
+
+
 
